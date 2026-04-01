@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Assessment Demo Task Board App
 
-## Getting Started
+A Demo App Bioler Plate
 
-First, run the development server:
+## Features
+- **React** (Caching Data)
+- **Next.JS** (Caching Data)
+- 🔐 **TypeScript** (register + login)
+- 📦 **Items CRUD** (protected endpoints)
+- 👤 **User Profile** management
+- 🔍 **PostgreSQL** database
+- 📄 **Swagger UI** auto-docs (`/docs`)
+- ⚡ **Async** SQLAlchemy 
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Project Structure
+
+```
+assessment-demo-task-board-api/
+├── app/
+│   ├── configs/
+│   │   ├── __init__.py
+│   │   └── config.py
+│   │   └── dependencies.py
+│   │   └── security.py
+│   ├── models/
+│   │   ├── __init__.py
+│   │   └── models.py
+│   └── routes/
+│   │   ├── __init__.py
+│   │   ├── assignees.py
+│   │   ├── auth.py
+│   │   ├── labels.py
+│   │   └── tasks.py
+│   ├── schemas/
+│   │   ├── __init__.py
+│   │   ├── assignee.py
+│   │   ├── auth.py
+│   │   ├── label.py
+│   │   ├── task.py
+│   │   └── task_relations.py
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   └── auth.py
+│   │   └── custom_api.py
+│   │   └── taskboard_handler.py
+│   ├── __init__.py
+│   ├── main.py
+│   ├── database.py
+├── .env
+├── requirements.txt
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Quick Start
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Instruction of install packages:
+```bash
+# creating next.js app 
+npx create-next-app@latest task-board-app
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# add npm packages dependencies
+npm install framer-motion 
+npm install clsx tailwind-merge
+npm install tailwindcss @tailwindcss/postcss @tailwindcss/cli
+npm install lucide-react 
+npm install zustand
+npm install @mui/material @mui/icons-material @emotion/react @emotion/styled
+npm install uuid
+npm install date-fns
+npm install @dnd-kit/core
+npm install @dnd-kit/sortable
+npm install @dnd-kit/utilities
 
-## Learn More
+# add npm packages devDependencies
+npm install -D tailwindcss@latest postcss autoprefixer
+npm install -D @types/uuid
+npm install -D jest
+npm install -D jest-environment-jsdom
+npm install -D @testing-library/react
+npm install -D @testing-library/jest-dom
+npm install -D @testing-library/user-event
+npm install -D @ts-jest
+npm install -D @types/jest
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
