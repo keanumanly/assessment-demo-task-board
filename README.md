@@ -2,52 +2,42 @@
 
 A Demo App Bioler Plate
 
-## Features
-- **React** (Caching Data)
-- **Next.JS** (Caching Data)
-- 🔐 **TypeScript** (register + login)
-- 📦 **Items CRUD** (protected endpoints)
-- 👤 **User Profile** management
-- 🔍 **PostgreSQL** database
-- 📄 **Swagger UI** auto-docs (`/docs`)
-- ⚡ **Async** SQLAlchemy 
-
 ## Project Structure
 
 ```
-assessment-demo-task-board-api/
-├── app/
-│   ├── configs/
-│   │   ├── __init__.py
-│   │   └── config.py
-│   │   └── dependencies.py
-│   │   └── security.py
-│   ├── models/
-│   │   ├── __init__.py
-│   │   └── models.py
-│   └── routes/
-│   │   ├── __init__.py
-│   │   ├── assignees.py
-│   │   ├── auth.py
-│   │   ├── labels.py
-│   │   └── tasks.py
-│   ├── schemas/
-│   │   ├── __init__.py
-│   │   ├── assignee.py
-│   │   ├── auth.py
-│   │   ├── label.py
-│   │   ├── task.py
-│   │   └── task_relations.py
+assessment-demo-task-board/
+├── src/
+│   ├── app/
+│   │   └── globals.css
+│   │   └── layout.tsx
+│   │   └── page.tsx
+│   ├── components/
+│   ├───└── board/
+│   │   │   └── BoardColumn.tsx
+│   │   │   └── KanbanBoard.tsx
+│   │   │   └── TaskCard.tsx
+│   │   │   └── TaskModal.tsx
+│   ├───└── layout/
+│   │   │   └── BoardLayout.tsx
+│   └── lib/
+│   │   ├── MuiRegistry.tsx
+│   │   ├── seed.ts
+│   │   ├── theme.ts
+│   ├── store/
+│   │   ├── boardStore.ts
+│   ├── types/
+│   │   ├── index.ts
 │   ├── utils/
-│   │   ├── __init__.py
-│   │   └── auth.py
-│   │   └── custom_api.py
-│   │   └── taskboard_handler.py
-│   ├── __init__.py
-│   ├── main.py
-│   ├── database.py
-├── .env
-├── requirements.txt
+│   │   ├── index.ts
+├── .gitignore
+├── AGENTS.md
+├── CLAUDE.md
+├── eslint.clonfiog.mjs
+├── next-env.d.ts
+├── next-config.ts
+├── package.json
+├── postcss.config.mjs
+├── tsconfig.json
 └── README.md
 ```
 
